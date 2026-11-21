@@ -137,10 +137,9 @@ From the repository root:
 LC_ALL=en_US.UTF-8 Rscript -e 'source("source_all.R")'
 ```
 
-Alternatively, source `R/00` to `R/14` in order in an R session; `CLAUDE.md`
-describes the interactive workflow. The scripts write intermediates to
-`results/` (untracked) and deliverables to `outputs/`. A full run takes under a
-minute once the msigdbr cache exists.
+Alternatively, source `R/00` to `R/14` in order in an R session. The scripts
+write intermediates to `results/` (untracked) and deliverables to `outputs/`. A
+full run takes under a minute once the msigdbr cache exists.
 
 **Locale.** Gene order within each set follows the session's collation. v1 was
 built under `en_US.UTF-8`; under the C locale, 66 sets come out in a different
@@ -225,8 +224,6 @@ library, so the fixes wait for a content release.
   - `docs/mammary_dev_sets_catalog_w_decisions_on_consensus_and_method.md`
     reads HE/LE as high/low estrogen. They are high-/low-expressing clusters.
   - `docs/mammary_dev_signalling.md` still lists PTHrP, which R/06 dropped.
-- **`CLAUDE.md` predates some decisions.** For example, the human export is the
-  union of paralogs, not one-to-one, and TF sets are named `TFT_*`.
 
 ## Repository layout
 
@@ -240,7 +237,6 @@ outputs/gmt/       mouse and human GMTs (the deliverable)
 outputs/qc/        provenance table and QC artefacts
 docs/              method and decision notes
 docs/history/      planning notes, prompts and handoffs from the build
-CLAUDE.md          rules for development with Claude Code
 CHANGELOG.md       release notes
 LICENSE            MIT (code and docs)
 LICENSE-DATA       terms of the gene sets
