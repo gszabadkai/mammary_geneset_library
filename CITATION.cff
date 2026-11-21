@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: >-
+  If you use this gene-set library, please cite it as below, and cite the
+  sources of the sets you use (README.md, "Sources").
+type: dataset
+title: >-
+  mammary_geneset_library: mouse gene sets for mammary development,
+  mitochondria, MYC and metabolism
+version: v1.0.1
+date-released: 2026-11-21
+authors:
+  - family-names: Szabadkai
+    given-names: Gyorgy
+    orcid: "https://orcid.org/0000-0002-3006-3577"
+    affiliation: "University College London; University of Padova"
+# DOI placeholder: add the DOI once the release is deposited, then uncomment.
+# doi: 10.xxxx/xxxxxxx
+# Licences: the code is MIT (LICENSE); the gene sets are CC BY 4.0 for the
+# compilation and the author's own sets, and other sets keep their sources'
+# terms (LICENSE-DATA). No single SPDX identifier describes this, so the
+# `license` key is left out.
+abstract: >-
+  986 mouse gene sets (MGI symbols, with HGNC-symbol parallels) in nine
+  categories: MitoCarta3.0, MYC signatures, mammary development, metabolism,
+  proliferation, transcription-factor targets, mitochondrial-biogenesis
+  discrimination, apoptosis and cell death, and biogenesis x apoptosis
+  intersections. GMT files for fgsea and GSVA, with a per-set provenance
+  table.
+keywords:
+  - gene sets
+  - GSEA
+  - GSVA
+  - mouse
+  - mammary gland
+  - mitochondria
+  - MitoCarta
+  - MYC

@@ -1,0 +1,141 @@
+Licence for the gene sets (data)
+mammary_geneset_library v1.0.1
+Copyright (c) 2026 Gyorgy Szabadkai
+
+Scope
+-----
+This file covers the gene sets and tables in outputs/ (the mouse and human GMT
+files, outputs/qc/provenance_table.csv and the other tables in outputs/qc/) and
+the author's own input files in data/raw/. The code and documentation are under
+the MIT licence in LICENSE. The third-party input files in data/raw/ keep their
+own licences, given with their attribution lines in data/raw/README.md.
+
+
+1. CC BY 4.0: the compilation and the author's own sets
+--------------------------------------------------------
+The compilation - the selection, naming, arrangement and annotation of the 986
+sets, the GMT files, and the provenance and QC tables as a whole - and the sets
+that are the author's own work are licensed under the Creative Commons
+Attribution 4.0 International licence (CC BY 4.0):
+https://creativecommons.org/licenses/by/4.0/
+
+The author's own sets are:
+  GS_METAB_*   64 sets   the group's metabolic gene compendium
+  METABRIC_*   18 sets   the group's gene lists from its analysis of METABRIC
+
+
+2. Every other set keeps the terms of its source
+-------------------------------------------------
+Every other set was built from one or more third-party sources and keeps the
+terms of its source. outputs/qc/provenance_table.csv gives the source of each
+set in its `source` column; for MSigDB sets the MSigDB set name is in
+`description`. A set built from several sources keeps the terms of all of
+them. The human GMTs hold the same sets mapped through Ensembl orthologs
+(Ensembl imposes no restrictions) and keep the same terms.
+
+2a. Sources that allow redistribution with attribution
+
+  provenance `source`                 sets   terms
+  MSIGDB, except the 24 in 2b           83   CC BY 4.0 (MSigDB 2026.1)
+  HENRY                                 36   CC BY 4.0 (Henry et al. 2021)
+  PAL2017                               15   CC BY 4.0 (Pal et al. 2017)
+  SAEKI                                 10   CC BY 4.0 (Saeki et al. 2021)
+  Pommier et al. ... gene sets           6   CC BY 4.0 (Pommier et al. 2020)
+  CHIPATLAS                              6   CC BY-SA 4.0, as follows
+
+ChIP-Atlas states that its data are licensed under CC BY 4.0
+(https://chip-atlas.org/). The LSDB Archive, which hosts ChIP-Atlas, states CC
+BY-SA 4.0 (https://dbarchive.biosciencedbc.jp/en/chip-atlas/lic.html). The six
+TFT_*_CHIPATLAS sets, and the Category 7 and 9 sets built on them, are
+therefore offered under CC BY-SA 4.0:
+https://creativecommons.org/licenses/by-sa/4.0/
+The sets built on them are all 16 Category 7 sets (Biogenesis_discrimination)
+and the 21 Category 9 sets (Biogenesis_apoptosis_intersections) whose names do
+not begin MITO_NU_. These sets also keep the terms in 2b for DoRothEA and
+MitoCarta3.0 and, where their names show it, for RCDdb (_AND_TANG_) and KEGG
+(_AND_CDC_).
+
+2b. Sources that do not grant redistribution, or that restrict use
+
+The sets below are provided with attribution under their sources' terms. They
+are not licensed under CC BY 4.0, and nothing in this repository grants rights
+that their sources do not.
+
+  KEGG and BioCarta, via MSigDB. MSigDB distributes these sets "under license
+  to the Broad Institute, Inc., with qualified permission"
+  (https://www.gsea-msigdb.org/gsea/msigdb_license_terms.jsp).
+    - The 24 MSIGDB sets whose description names a KEGG_LEGACY (23) or
+      BIOCARTA (1) set: APOP_KEGG;
+      METAB_{ARG_PRO, BCAA, FA, GLN_GLU, GLYCEROPHOSPHOLIPID, GLYCOLYSIS,
+      MET_CYS, ONE_CARBON, OXPHOS, PPP, PURINE, PYRIMIDINE, SER_GLY, TCA}_KEGG;
+      MG_SIG_{ERBB, HH, JAKSTAT, NOTCH, TGFB, WNT}_KEGG; MG_SIG_RANKL_BIOCARTA;
+      PROLIF_{CELL_CYCLE, DNA_REPLICATION}_KEGG.
+    - The 6 CDC_* sets (the author's cell-death catalogue, which includes
+      genes taken from KEGG pathways) and the 7 Category 9 sets *_AND_CDC_*.
+
+  DoRothEA: "DoRothEA is intended only for academic use as in contains
+  resources whose licenses don't permit commercial use."
+  (https://saezlab.github.io/dorothea/)
+    - DOROTHEA: the 6 TFT_*_DOROTHEA_ABC sets.
+    - DOROTHEA+CHUNG: the 70 TFT_*_CHUNG sets.
+    - All 16 Category 7 sets and the 21 Category 9 sets built on them.
+
+  MitoCarta3.0 (Rath et al. 2021): no licence stated; the MitoCarta3.0 page
+  asks for citation only.
+    - The 127 MITOCARTA_* sets.
+    - GRAY_CHEA_MITO: the 218 TFT_*_GRAY_*_MITO sets.
+    - The 12 Category 7 sets ending _MITO, and all 26 Category 9 sets.
+
+  RCDdb (Wang et al. 2024; named "Tang et al. 2024" in provenance_table.csv):
+  no licence stated.
+    - The 15 TANG_* sets, and the 13 Category 9 sets *_AND_TANG_*.
+
+  Felsher MYC signatures: not open access.
+    - The 17 MYC_* sets (sources "Felsher MYC compendium GMX ..." and
+      "Felsher integrative signature ...").
+
+  Supplements under CC BY-NC-ND 4.0 (non-commercial, no derivatives):
+  Giraddi et al. 2018, Chung et al. 2019, Gray et al. 2023.
+    - GIRADDI (12), CHUNG (11), GRAY (15), GRAY_CHEA (142) and
+      GRAY_CHEA_MITO (218) sets.
+    - DOROTHEA+CHUNG (70): the transcription factors come from Chung et al.
+    - CONSENSUS: the 3 MG_*_CONSENSUS sets, which vote across atlases
+      including Giraddi et al. and Gray et al.
+
+  Supplements with no licence: Scheele et al. 2017, Garcia Sola et al. 2021.
+    - SCHEELE (9) and GARCIASOLA (31) sets.
+    - The 3 MG_*_CONSENSUS sets, which also vote on Garcia Sola et al.
+
+
+3. The QC tables in outputs/qc/
+--------------------------------
+These are part of the compilation (CC BY 4.0), except content they reproduce
+from a source, which keeps that source's terms: chung_tf_annotation.csv
+reproduces the TF clusters of Chung et al. 2019 (Table S2), and
+gray_chea_mito_tf_shortlist.csv the CHEA3 rankings of Gray et al. 2023.
+
+
+4. The author's own files in data/raw/
+---------------------------------------
+user_curated/GS_metabolic_genes_list.xlsx,
+user_curated/METABRIC_bicluster_gene_lists.csv,
+from_myc_mouse/gene_sets_list.rds and
+from_myc_mouse/cell_death_genes_consolidated.rds are the author's and are
+licensed under CC BY 4.0, except content taken from a source, which keeps that
+source's terms: gene_sets_list.rds holds MitoCarta3.0-derived and Felsher MYC
+sets besides MSigDB Hallmark sets, and cell_death_genes_consolidated.rds
+includes membership taken from KEGG.
+
+
+5. Attribution
+--------------
+Cite this library (CITATION.cff) and the source of each set you use (README.md,
+"Sources").
+
+
+6. No warranty
+--------------
+The sets are provided "as is", without warranty of any kind. Whether a list of
+gene names taken from a source is protected by that source's terms is not
+settled here. For uses the terms above may not allow, for example commercial
+use, check with the source.

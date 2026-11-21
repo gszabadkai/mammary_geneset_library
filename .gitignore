@@ -1,0 +1,43 @@
+# === R session junk ===
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+
+# === OS files ===
+.DS_Store
+Icon?
+Thumbs.db
+
+# === Generated artifacts ===
+# Intermediates from numbered scripts - regenerable from data/raw/
+results/
+
+# outputs/: track the GMT and QC deliverables and their checksums, but not the
+# append-only ortholog mapping log (11 MB, appended to on every run).
+# (A bare "outputs/" rule cannot be re-included below; "outputs/*" can.)
+outputs/*
+!outputs/gmt/
+!outputs/qc/
+!outputs/SHA256SUMS
+outputs/qc/ortholog_mapping_report.csv
+
+# === Large raw data not suitable for git ===
+# Put anything too large for git here.
+data/raw/large/
+
+# === Inputs that may not be redistributed ===
+# data/raw/README.md lists them. data/fetch_inputs.R downloads MitoCarta3.0;
+# the others are placed by hand. Never commit them.
+data/raw/Mouse.MitoCarta3.0.xls
+data/raw/*.part
+data/raw/mammary_dev_atlases/Scheele-et-al_*
+data/raw/mammary_dev_atlases/Garcia-Sola-et-al_*
+data/raw/mammary_dev_atlases/Giraddi-et-al_*
+data/raw/mammary_dev_atlases/Chung-et-al_*
+data/raw/mammary_dev_atlases/Gray-et-al_*
+data/raw/from_myc_mouse/cell-death/
+data/raw/from_myc_mouse/myc_signature_genesets.gmx
+data/raw/from_myc_mouse/felsher_integrative_signature.csv
+data/raw/from_myc_mouse/mitocarta_pathways.csv
+data/raw/user_curated/METABRIC_allSampleParameters_*
