@@ -280,6 +280,9 @@ CITATION.cff       how to cite
 - MYC signatures (the Felsher files): Sullivan et al. 2022, Oncogene
   41:4960-4970, https://doi.org/10.1038/s41388-022-02458-9. The integrative
   signature is the 67-gene signature of its Supplementary Table 8.
+  `MYC_felsher_integrative_signature` carries 61 of these 67 genes: six were
+  lost when myc_mouse converted the signature to mouse symbols, and the human
+  set's 62nd gene, EIF5AL1, is a second human ortholog of mouse Eif5a.
   - `MYC_MYC_UP.V1_UP` is `MYC_UP.V1_UP` from the MSigDB oncogenic
     signatures: Bild et al. 2006, Nature 439:353-357,
     https://doi.org/10.1038/nature04296

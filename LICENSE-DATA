@@ -37,6 +37,7 @@ them. The human GMTs hold the same sets mapped through Ensembl orthologs
 
   provenance `source`                 sets   terms
   MSIGDB, except the 24 in 2b           83   CC BY 4.0 (MSigDB 2026.1)
+  Felsher MYC compendium GMX ...        13   CC BY 4.0 (MSigDB), see below
   HENRY                                 36   CC BY 4.0 (Henry et al. 2021)
   PAL2017                               15   CC BY 4.0 (Pal et al. 2017)
   SAEKI                                 10   CC BY 4.0 (Saeki et al. 2021)
@@ -54,6 +55,22 @@ and the 21 Category 9 sets (Biogenesis_apoptosis_intersections) whose names do
 not begin MITO_NU_. These sets also keep the terms in 2b for DoRothEA and
 MitoCarta3.0 and, where their names show it, for RCDdb (_AND_TANG_) and KEGG
 (_AND_CDC_).
+
+Of the 16 sets whose source is "Felsher MYC compendium GMX ...", 13 are MSigDB
+sets by name and keep MSigDB's terms (CC BY 4.0). Each library name is the
+MSigDB name with the prefix MYC_. They were taken from the compendium
+distributed with Sullivan et al. 2022 (Oncogene 41:4960-4970,
+doi:10.1038/s41388-022-02458-9), not from MSigDB 2026.1:
+    - C2 CGP: MYC_ALFANO_MYC_TARGETS, MYC_BILD_MYC_ONCOGENIC_SIGNATURE,
+      MYC_COLLER_MYC_TARGETS_UP, MYC_DANG_MYC_TARGETS_UP,
+      MYC_DANG_REGULATED_BY_MYC_UP, MYC_ELLWOOD_MYC_TARGETS_UP,
+      MYC_SCHUHMACHER_MYC_TARGETS_UP, MYC_YU_MYC_TARGETS_UP.
+    - C2 CP:PID: MYC_PID_MYC_ACTIV_PATHWAY, MYC_PID_MYC_PATHWAY.
+    - C6 (oncogenic signatures): MYC_MYC_UP.V1_UP.
+    - H (hallmarks): MYC_HALLMARK_MYC_TARGETS_V2.
+    - MYC_MENSSEN_MYC_TARGETS: MSigDB has a gene-set page under this name,
+      but the set is not in MSigDB 2026.1.
+The other 3 sets from the compendium are in 2b.
 
 2b. Sources that do not grant redistribution, or that restrict use
 
@@ -95,9 +112,14 @@ that their sources do not.
   licence.
     - The 15 TANG_* sets, and the 13 Category 9 sets *_AND_TANG_*.
 
-  Felsher MYC signatures: not open access.
-    - The 17 MYC_* sets (sources "Felsher MYC compendium GMX ..." and
-      "Felsher integrative signature ...").
+  Felsher MYC signatures (Sullivan et al. 2022, Oncogene 41:4960-4970,
+  doi:10.1038/s41388-022-02458-9): not open access.
+    - The 4 Felsher-laboratory MYC_* sets, which are not MSigDB sets:
+      MYC_dang_myc_core_genes, MYC_jung_myc_activity_signature and
+      MYC_MUHAR_MYC_SIGNATURE (source "Felsher MYC compendium GMX ..."), and
+      MYC_felsher_integrative_signature (source "Felsher integrative
+      signature ...").
+    - The 13 other MYC_* sets of Category 2 are MSigDB sets; see 2a.
 
   Supplements under CC BY-NC-ND 4.0 (non-commercial, no derivatives):
   Giraddi et al. 2018, Chung et al. 2019, Gray et al. 2023.

@@ -22,11 +22,11 @@ code-only Cheng 2023, and the parked Pal 2021 BCR atlas, none of which are stage
 
 | File | Source | DOI | Accession | Sheet-of-interest / use | Method |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| `Gray-et-al_2023_Suppl1.xlsx` | Gray et al. 2023 (Cell Reports) | 10.1016/j.celrep.2023.113293 | Mendeley Data (see table) | Major lineage signatures BA / HS / AP | gsva |
-| `Gray-et-al_2023_Suppl2.xlsx` | Gray et al. 2023 | 10.1016/j.celrep.2023.113293 | Mendeley Data | Adult CyTOF subtype HE vs LE DE (logFC, padj), per-lineage worksheets | fgsea |
-| `Gray-et-al_2023_Suppl3.xlsx` | Gray et al. 2023 | 10.1016/j.celrep.2023.113293 | Mendeley Data | CHEA TF + signature gene lists for subtype HE / LE | gsva |
-| `Gray-et-al_2023_Suppl4.xlsx` | Gray et al. 2023 | 10.1016/j.celrep.2023.113293 | Mendeley Data | TEB vs ductal DE (logFC, padj) - genuine pubertal contrast | fgsea |
-| `Gray-et-al_2023_Suppl5.xlsx` | Gray et al. 2023 | 10.1016/j.celrep.2023.113293 | Mendeley Data | CHEA TF signature lists for TEB / ductal | gsva |
+| `Gray-et-al_2023_Suppl1.xlsx` | Gray et al. 2023 (Cell Reports) | 10.1016/j.celrep.2023.113293 | The article's supplementary files, not Mendeley Data (see `../README.md`) | Major lineage signatures BA / HS / AP | gsva |
+| `Gray-et-al_2023_Suppl2.xlsx` | Gray et al. 2023 | 10.1016/j.celrep.2023.113293 | The article's supplementary files | Adult CyTOF subtype HE vs LE DE (logFC, padj), per-lineage worksheets | fgsea |
+| `Gray-et-al_2023_Suppl3.xlsx` | Gray et al. 2023 | 10.1016/j.celrep.2023.113293 | The article's supplementary files | CHEA TF + signature gene lists for subtype HE / LE | gsva |
+| `Gray-et-al_2023_Suppl4.xlsx` | Gray et al. 2023 | 10.1016/j.celrep.2023.113293 | The article's supplementary files | TEB vs ductal DE (logFC, padj) - genuine pubertal contrast | fgsea |
+| `Gray-et-al_2023_Suppl5.xlsx` | Gray et al. 2023 | 10.1016/j.celrep.2023.113293 | The article's supplementary files | CHEA TF signature lists for TEB / ductal | gsva |
 | `Garcia-Sola-et-al_2021_Suppl1.xlsx` | Garcia Sola et al. 2021 (J Mammary Gland Biol Neoplasia) | 10.1007/s10911-021-09488-1 | GEO GSE106273 / GSE103275 / GSE111113 (integrated) | 20 global postnatal clusters, DEGs ranked by logFC (truncate) | fgsea |
 | `Garcia-Sola-et-al_2021_Suppl2.xlsx` | Garcia Sola et al. 2021 | 10.1007/s10911-021-09488-1 | GEO (integrated) | Hormone-sensing trajectory, 9 clusters with DEGs | fgsea |
 | `Garcia-Sola-et-al_2021_Suppl3.xlsx` | Garcia Sola et al. 2021 | 10.1007/s10911-021-09488-1 | GEO (integrated) | Alveolar trajectory, 10 clusters with DEGs | fgsea |
