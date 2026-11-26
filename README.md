@@ -183,7 +183,7 @@ sources of the sets you use ([Sources](#sources)).
     - DoRothEA (academic use only);
     - MitoCarta3.0;
     - RCDdb;
-    - the Felsher MYC signatures;
+    - the four Felsher-laboratory MYC sets (named in LICENSE-DATA);
     - the CC BY-NC-ND supplements (Giraddi, Chung, Gray);
     - the supplements without a licence (Scheele, Garcia Sola).
   - The six `TFT_*_CHIPATLAS` sets, and the Category 7 and 9 sets built on
