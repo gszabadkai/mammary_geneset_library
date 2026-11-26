@@ -86,8 +86,13 @@ that their sources do not.
     - GRAY_CHEA_MITO: the 218 TFT_*_GRAY_*_MITO sets.
     - The 12 Category 7 sets ending _MITO, and all 26 Category 9 sets.
 
-  RCDdb (Wang et al. 2024; named "Tang et al. 2024" in provenance_table.csv):
-  no licence stated.
+  RCDdb, http://chenyclab.com/RCDdb (Wang et al. 2024, Comput Struct
+  Biotechnol J 23:3211-3221, doi:10.1016/j.csbj.2024.08.012;
+  provenance_table.csv credits it to "Tang et al. 2024"). The website states:
+  "The RCDdb database is freely available to the research community using
+  the web link (http://chenyclab.com/RCDdb). Users are not required to
+  register or login to access features in the database." It states no
+  licence.
     - The 15 TANG_* sets, and the 13 Category 9 sets *_AND_TANG_*.
 
   Felsher MYC signatures: not open access.

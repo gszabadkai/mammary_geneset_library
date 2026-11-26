@@ -47,13 +47,13 @@ set's source.
 | # | Category | Sets | Prefixes | Sources |
 |---|---|---|---|---|
 | 01 | MitoCarta | 127 | `MITOCARTA_*` | MitoCarta3.0 mouse inventory and MitoPathways; nuclear/mtDNA OXPHOS split; apoptosis PRO/ANTI lists |
-| 02 | MYC_signatures | 17 | `MYC_*` | Felsher MYC signature compendium (16) and integrative signature (1) |
+| 02 | MYC_signatures | 17 | `MYC_*` | Felsher MYC signature compendium (16) and integrative signature (1), from Sullivan et al. 2022 |
 | 03 | Mammary_development | 203 | `MG_*`, `MG_*_CONSENSUS`, `MG_SIG_*`, `POMMIER_*`, `METABRIC_*` | Eight mouse mammary atlases (Henry 36, Garcia Sola 31, Gray 15, Pal 15, Giraddi 12, Chung 11, Saeki 10, Scheele 9); cross-atlas consensus (3); MSigDB signalling pathways (37); the group's METABRIC gene lists (18); Pommier et al. (6) |
-| 04 | Metabolism | 103 | `METAB_*`, `GS_METAB_*` | MSigDB (39); the group's GS_metabolic compendium (64) |
+| 04 | Metabolism | 103 | `METAB_*`, `GS_METAB_*` | MSigDB (39); the group's GS_metabolic compendium (64), described in Menegollo et al. 2024 |
 | 05 | Proliferation | 14 | `PROLIF_*` | MSigDB (confounder controls) |
 | 06 | TF_targets | 444 | `TFT_<TF>_{DOROTHEA_ABC,MSIGDB,CHIPATLAS,CHUNG}`, `TFT_<TF>_GRAY_<CTX>[_MITO]` | Gray et al. CHEA3 programmes (142) and their MitoCarta overlaps (218); DoRothEA regulons of the Chung et al. TFs (70); DoRothEA (6); ChIP-Atlas (6); MSigDB C3:TFT (2) |
 | 07 | Biogenesis_discrimination | 16 | `MYC_MITO`, `CORE_MITO`, `DEVELOPMENTAL_MITO`, ... | Target unions (DoRothEA, ChIP-Atlas, MSigDB) of MYC, ESR1, E2F1 and the PGC1a axis (ESRRA, NRF1, GABPA), intersected with MitoCarta3.0 or with the METABRIC bicluster lists |
-| 08 | Apoptosis | 36 | `APOP_*`, `TANG_*`, `CDC_*` | MSigDB (15); RCDdb cell-death modalities (15); the author's cell-death catalogue (6) |
+| 08 | Apoptosis | 36 | `APOP_*`, `TANG_*`, `CDC_*` | MSigDB (15); RCDdb cell-death modalities (15; Wang et al. 2024); the author's cell-death catalogue (6) |
 | 09 | Biogenesis_apoptosis_intersections | 26 | `<biogenesis>_AND_<death catalogue>` | Category 7 sets and nuclear MitoCarta, crossed with MitoCarta apoptosis, RCDdb, CDC and Hallmark apoptosis sets |
 
 How the sets were chosen is documented in `docs/`:
@@ -208,10 +208,11 @@ library, so the fixes wait for a content release.
 - **Mixed MitoCarta universe.** The 218 `TFT_*_GRAY_*_MITO` sets use the
   1,037-gene Sheet-4 universe. `MITOCARTA_ALL` and Categories 7 and 9 use the
   full 1,140-gene inventory.
-- **"Tang et al. 2024" is a misattribution.** The `TANG_*` sets and their
-  provenance text cite "Tang et al. 2024", but the DOI they give
-  (10.1016/j.csbj.2024.08.012) is RCDdb, Wang et al. 2024. No author is named
-  Tang.
+- **The `TANG_*` sets are credited to "Tang et al. 2024".** The `source`
+  column of `provenance_table.csv` and the GMT descriptions read "Tang et al.
+  2024 (doi:10.1016/j.csbj.2024.08.012)". That DOI is RCDdb, Wang et al. 2024
+  (see [Sources](#sources)); no author is named Tang. The `TANG_` set names
+  stay.
 - **84 sets carry a bare `fgsea` method tag.** They come from builders that
   predate the size-aware policy (R/07 lanes 1 and 3). Use `fgsea_eligible` and
   `gsva_eligible` instead.
@@ -273,14 +274,22 @@ CITATION.cff       how to cite
 - ChIP-Atlas: Zou et al. 2024, Nucleic Acids Res,
   https://doi.org/10.1093/nar/gkae358. Attribution: "ChIP-Atlas © Shinya Oki
   (Kyoto University)".
-- RCDdb: Wang et al. 2024, Comput Struct Biotechnol J 23:3211,
+- RCDdb (the `TANG_*` sets): http://chenyclab.com/RCDdb. Wang et al. 2024,
+  Comput Struct Biotechnol J 23:3211-3221,
   https://doi.org/10.1016/j.csbj.2024.08.012
-- MYC signatures (probable source): Sullivan et al. 2022, Oncogene 41:4960,
-  https://doi.org/10.1038/s41388-022-02458-9
+- MYC signatures (the Felsher files): Sullivan et al. 2022, Oncogene
+  41:4960-4970, https://doi.org/10.1038/s41388-022-02458-9. The integrative
+  signature is the 67-gene signature of its Supplementary Table 8.
+  - `MYC_MYC_UP.V1_UP` is `MYC_UP.V1_UP` from the MSigDB oncogenic
+    signatures: Bild et al. 2006, Nature 439:353-357,
+    https://doi.org/10.1038/nature04296
 - METABRIC: Curtis et al. 2012, Nature 486:346,
   https://doi.org/10.1038/nature10983
 - Pommier et al. 2020, Nat Commun 11:3431,
   https://doi.org/10.1038/s41467-020-17249-7
+- The group's metabolic compendium (`GS_METAB_*`) and the Pommier lists:
+  their compilation is described in Menegollo et al. 2024, Cancer Res
+  84:2911-2925, https://doi.org/10.1158/0008-5472.CAN-23-3172
 - Ensembl: human-mouse orthologs from Ensembl Compara via biomaRt (release not
   recorded), https://www.ensembl.org
 - Mammary atlases:
