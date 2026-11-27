@@ -1,6 +1,6 @@
 # CHANGELOG
 
-## v1.0.1 - 2026-11-21 (first public release; library content unchanged)
+## v1.0.1 - 2026-11-21, released 2026-12-01 (first public release; library content unchanged)
 
 The library content is identical to v1.0. GMT file names keep the content
 version `v1`. The "v1" entry below is the release tagged `v1.0`. This

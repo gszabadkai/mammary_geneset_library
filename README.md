@@ -5,6 +5,7 @@ development, mitochondria (MitoCarta3.0), MYC, metabolism, proliferation,
 transcription-factor targets and cell death, in 986 sets across nine functional
 categories, with MGI (mouse) symbols and HGNC (human) parallels. It was built
 for the author's myc_mouse and mitoPPS projects.
+The analysis that uses this library: https://github.com/gszabadkai/myc_oxphos_paper, https://doi.org/10.5281/zenodo.24609229.
 
 - Release: **v1.0.1**, the first public release. Its gene sets are
   byte-identical to v1.0.
@@ -197,7 +198,7 @@ sources of the sets you use ([Sources](#sources)).
 
 - GMT file names carry the library **content** version (`v1`). Releases:
   - `v1.0` (2026-06-20): used to finalise myc_mouse.
-  - `v1.0.1` (2026-11-21): this public release, with identical gene sets.
+  - `v1.0.1` (2026-12-01): this public release, with identical gene sets.
 - Any change to set content bumps the content version (v1.1, v2) and gets a
   `CHANGELOG.md` entry. A released GMT is never overwritten.
 
