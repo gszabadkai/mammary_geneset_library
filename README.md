@@ -164,7 +164,8 @@ gene order.
 
 > Szabadkai G. mammary_geneset_library: mouse gene sets for mammary
 > development, mitochondria, MYC and metabolism. Version v1.0.1, 2026.
-> DOI: *to be added* (placeholder).
+> https://doi.org/10.5281/zenodo.24608994.
+> Repository: https://github.com/gszabadkai/mammary_geneset_library
 
 `CITATION.cff` has the same in machine-readable form. Please also cite the
 sources of the sets you use ([Sources](#sources)).
